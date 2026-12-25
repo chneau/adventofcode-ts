@@ -63,7 +63,6 @@ export const p2 = async (input = _input) => {
 };
 
 import { cc, ptr } from "bun:ffi";
-// @ts-expect-error
 import source from "./c/aoc_2025_02.c" with { type: "file" };
 
 const lib = cc({

@@ -1,6 +1,5 @@
 import { cc, ptr } from "bun:ffi";
 import z from "zod";
-// @ts-expect-error
 import source from "./c/aoc_2025_12.c" with { type: "file" };
 import { fetchInput } from "./session";
 
